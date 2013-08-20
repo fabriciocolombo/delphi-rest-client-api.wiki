@@ -16,7 +16,7 @@ For serialization work fine, the object must be declared as follows, with public
       class function NewFrom(Id: Integer; Name, EMail: String): TPerson;
     end;
 
-Delphi 7
+Old RTTI (Delphi 7 to 2009)
 -----------
 
 Now serialization is available for delphi 2009 and older, using old RTTI(Run-time Type Information). This serialization mode is much more restricted, due to own limitations of existing RTTI in previous versions of Delphi.
