@@ -26,8 +26,6 @@ The objects are transmitted in JSON format. To function properly, the object mus
       class function NewFrom(Id: Integer; Name, EMail: String): TPerson;
     end;
 
-See more details about serialization here: [Serialization](https://github.com/fabriciocolombo/delphi-rest-client-api/wiki/Serialization)
-
 Samples
 ----------------
 
