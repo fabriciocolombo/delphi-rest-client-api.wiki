@@ -1,14 +1,3 @@
-Delpi REST Client uses the [JSON](http://www.json.org/) format over HTTP. The [SuperObject](https://code.google.com/p/superobject/) library handles transformation to and from Delphi types. SuperObject is lighter and less intrusive than the standard [DBXJson](http://docwiki.embarcadero.com/Libraries/XE5/en/Data.DBXJSON) library. SuperObject also adds the ``TSuperObjectHelper`` class helper to ``TObject`` which adds two ``FromJson`` constructors and a ``ToJson`` method to any ``TObject`` descendant:
-
-    TSuperObjectHelper = class helper for TObject
-    public
-      function ToJson(ctx: TSuperRttiContext = nil): ISuperObject;
-      constructor FromJson(const obj: ISuperObject; ctx: TSuperRttiContext = nil); overload;
-      constructor FromJson(const str: string; ctx: TSuperRttiContext = nil); overload;
-    end;
-
-SuperObject is incompatible with MacOS X and iOS, so DBXJson is available as a fallback for compatibility. SuperObject is the default on supported platforms. Disabling the ``USE_SUPER_OBJECT`` compiler directive in ``DelphiRest.inc`` will force the use of DBXJson.
-
 Serialization currently only works on public fields. However, the long-term plan is to use properties too and give configuration options. Field names are case sensitive. Take the following class as an example:
      
     TPerson = class(TObject)
