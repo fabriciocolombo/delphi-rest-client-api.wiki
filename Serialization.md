@@ -4,6 +4,7 @@ Serialization currently only works on public fields. However, the long-term plan
     public 
       (* Field names match the JSON field names, including case *)
       id: Integer;
+      [JsonName('personeName')] // it is optional
       name: String;
       email: String;
 
@@ -15,7 +16,7 @@ Would map to the following JSON:
 
     {
       "id": 12345,
-      "name": "David Example",
+      "personeName": "David Example",
       "email": "david.example@example.com"
     }
 
